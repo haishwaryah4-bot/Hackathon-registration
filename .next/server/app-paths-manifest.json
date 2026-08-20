@@ -1,5 +1,0 @@
-{
-  "/page": "app/page.js",
-  "/api/ai/chat/route": "app/api/ai/chat/route.js",
-  "/api/auth/me/route": "app/api/auth/me/route.js"
-}
